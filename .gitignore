@@ -1,0 +1,11 @@
+build/
+core/target/
+*.deb
+*.ipa
+*.key
+*.pem
+*.shsh*
+*login*.txt
+.DS_Store
+__pycache__/
+*.pyc

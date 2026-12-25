@@ -1,0 +1,4 @@
+#!/bin/sh
+killall skeuoreader-core >/dev/null 2>&1 || true
+killall SkeuoReader >/dev/null 2>&1 || true
+exit 0

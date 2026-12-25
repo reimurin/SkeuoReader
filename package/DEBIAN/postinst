@@ -1,0 +1,14 @@
+#!/bin/sh
+set -e
+if [ -f /Applications/SkeuoReader.app/SkeuoReader ]; then
+    chmod 0755 /Applications/SkeuoReader.app/SkeuoReader
+fi
+if [ -f /Applications/SkeuoReader.app/skeuoreader-core ]; then
+    chmod 0755 /Applications/SkeuoReader.app/skeuoreader-core
+fi
+mkdir -p /var/mobile/Library/Preferences/SkeuoReader/Books
+mkdir -p /var/mobile/Library/Caches/SkeuoReader/parsed
+chown -R mobile:mobile /var/mobile/Library/Preferences/SkeuoReader || true
+chown -R mobile:mobile /var/mobile/Library/Caches/SkeuoReader || true
+su mobile -c uicache >/dev/null 2>&1 || true
+exit 0

@@ -1,0 +1,9 @@
+Package: com.skeuoreader.app
+Name: SkeuoReader
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Native iOS 6 skeuomorphic Universal document reader (PDF, DOCX, XLSX, PPTX, TXT, MD) with auto-reflow, Wi-Fi transfer, and pure-Rust TLS 1.2/1.3 core.
+Maintainer: SkeuoReader
+Author: SkeuoReader
+Section: Productivity
+Priority: optional
